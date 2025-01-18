@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a5183d98b47417e9",
+    "type": "split",
+    "children": [
+      {
+        "id": "9fcd310fe45d0d18",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d0d4f97ea3bb99ac",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d7c924e7c59611b5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5488c60f70635190",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ac24d5b5b1ca8be8",
+    "type": "split",
+    "children": [
+      {
+        "id": "abd3a7db99fcdaab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fae139fe6b8bdbf9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Scraprunners.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Scraprunners"
+            }
+          },
+          {
+            "id": "26a0d8099748aee7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Scraprunners.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Scraprunners"
+            }
+          },
+          {
+            "id": "7b1e80c902fb5c7c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "16a3ee0fe2bf97df",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Scraprunners.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Scraprunners"
+            }
+          },
+          {
+            "id": "a6c77d69eb40d9b2",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "command-palette:Open command palette": false,
+      "homepage:Open homepage": false,
+      "darlal-switcher-plus:Open in Headings Mode": false,
+      "darlal-switcher-plus:Open Symbols for the active editor": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "e7a7b303c61786dc",
+  "lastOpenFiles": [
+    "Story/Game Flow.md",
+    "Info/Factions/scientists.md",
+    "Scraprunner.md",
+    "The Rizzler.md",
+    "Info/Upgrades/engine.md",
+    "Info/Mood boards/Player.canvas",
+    "Info/Mood boards/Bandit.canvas",
+    "Monthly/Music & Sounds.md",
+    "Untitled Kanban.md",
+    "Monthly/Programming.md",
+    "Monthly/Art.md",
+    "Gameplay/Game Systems/Contracts.md",
+    "Gameplay/Truck.md",
+    "Gameplay/Game Systems/upgrades.md",
+    "Info/Upgrades/weapons.md",
+    "Gameplay/Game Systems",
+    "Gameplay/Game Systems/Cargo System.md",
+    "Gameplay/Game Systems/Customization.md",
+    "Gameplay/Lore.md",
+    "Story/Final Event.md",
+    "Story",
+    "Gameplay/Game Systems/Embark.md",
+    "Story/Black Contract.md",
+    "Info/Mood boards/Desert.canvas",
+    "Info/Factions/Scientists.md",
+    "Event.md",
+    "Gameplay/Player.md",
+    "Gameplay/Music.md",
+    "Info/Mood boards/Scientist.canvas",
+    "Info/General/Factions.md",
+    "Info/Mood boards/Swamp.canvas",
+    "Info/Mood boards/Desert.canvas",
+    "Info/Mood boards/Forest.canvas",
+    "Info/Mood boards/Lake Bed.canvas",
+    "Boime Mood Boards",
+    "Info/Mood boards/Savanna.canvas",
+    "Info/Mood boards",
+    "Info/Biomes/Desert.md",
+    "Info/Upgrades/Tire.md",
+    "Info/Factions",
+    "Info/Biomes",
+    "Info/Upgrades",
+    "Info/General",
+    "Info/weapons",
+    "Info"
+  ]
+}
