@@ -1,20 +1,20 @@
 {
   "main": {
-    "id": "5324373015726ba8",
+    "id": "58c0506ff9e66ef5",
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "7b3caac50974641f",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "d3dce3fc375a442b",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -23,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "a5183d98b47417e9",
+    "id": "340a7c51fdc49504",
     "type": "split",
     "children": [
       {
-        "id": "9fcd310fe45d0d18",
+        "id": "b222ca1745533d1a",
         "type": "tabs",
         "children": [
           {
-            "id": "d0d4f97ea3bb99ac",
+            "id": "da6945d1bab4d274",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -43,13 +43,13 @@
             }
           },
           {
-            "id": "d7c924e7c59611b5",
+            "id": "543bc4f57cbe3660",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
                 "query": "",
-                "matchingCase": true,
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -60,7 +60,7 @@
             }
           },
           {
-            "id": "5488c60f70635190",
+            "id": "b25a03e69061b3b6",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -76,20 +76,20 @@
     "width": 300
   },
   "right": {
-    "id": "ac24d5b5b1ca8be8",
+    "id": "e1612dfe16a228a7",
     "type": "split",
     "children": [
       {
-        "id": "abd3a7db99fcdaab",
+        "id": "888f72c138dc337f",
         "type": "tabs",
         "children": [
           {
-            "id": "fae139fe6b8bdbf9",
+            "id": "b1c375a44f11cf25",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Scraprunners.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,25 +99,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Scraprunners"
+              "title": "Backlinks for Home"
             }
           },
           {
-            "id": "26a0d8099748aee7",
+            "id": "7f50407cb9f9bfd8",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Scraprunners.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Scraprunners"
+              "title": "Outgoing links from Home"
             }
           },
           {
-            "id": "7b1e80c902fb5c7c",
+            "id": "5fbf17552711556f",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -130,17 +130,19 @@
             }
           },
           {
-            "id": "16a3ee0fe2bf97df",
+            "id": "afca673c5b136570",
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {},
+              "state": {
+                "file": "Home.md"
+              },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Home"
             }
           },
           {
-            "id": "a6c77d69eb40d9b2",
+            "id": "ce4627a654e004b1",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -170,51 +172,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "d3dce3fc375a442b",
   "lastOpenFiles": [
     "Home.md",
-    "The Rizzler.md",
-    "Info/Mood boards/Bandit.canvas",
-    "Monthly/Programming.md",
-    "Monthly/Music & Sounds.md",
-    "Home-page.md",
-    "Scraprunner.md",
-    "Story/Game Flow.md",
-    "Info/Factions/scientists.md",
-    "Info/Upgrades/engine.md",
-    "Info/Mood boards/Player.canvas",
-    "Untitled Kanban.md",
-    "Monthly/Art.md",
-    "Gameplay/Game Systems/Contracts.md",
-    "Gameplay/Truck.md",
-    "Gameplay/Game Systems/upgrades.md",
-    "Info/Upgrades/weapons.md",
-    "Gameplay/Game Systems",
-    "Gameplay/Game Systems/Cargo System.md",
-    "Gameplay/Game Systems/Customization.md",
-    "Gameplay/Lore.md",
-    "Story/Final Event.md",
-    "Story",
-    "Gameplay/Game Systems/Embark.md",
-    "Story/Black Contract.md",
-    "Info/Mood boards/Desert.canvas",
-    "Info/Factions/Scientists.md",
-    "Event.md",
-    "Gameplay/Player.md",
-    "Gameplay/Music.md",
-    "Info/Mood boards/Scientist.canvas",
-    "Info/Mood boards/Swamp.canvas",
-    "Info/Mood boards/Desert.canvas",
-    "Info/Mood boards/Forest.canvas",
-    "Info/Mood boards/Lake Bed.canvas",
-    "Boime Mood Boards",
-    "Info/Mood boards/Savanna.canvas",
-    "Info/Mood boards",
-    "Info/Factions",
-    "Info/Biomes",
-    "Info/Upgrades",
-    "Info/General",
-    "Info/weapons",
-    "Info"
+    "2025-01-18.md",
+    "Untitled.canvas"
   ]
 }
