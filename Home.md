@@ -24,6 +24,6 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 			7. Remember Cursor Position
 			8. Tag Wrangle
 
-	-  Make sure your plugins looks like this: ![[plugins.png]]
+	-  Make sure your plugins looks like this: ![[_static/plugins.png]]
 1. ???
 2. Profit!
