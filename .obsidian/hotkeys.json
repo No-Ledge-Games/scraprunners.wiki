@@ -8,14 +8,6 @@
       "key": "Z"
     }
   ],
-  "editor:insert-wikilink": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "A"
-    }
-  ],
   "editor:open-search-replace": [],
   "workspace:goto-tab-1": [],
   "workspace:goto-tab-2": [],

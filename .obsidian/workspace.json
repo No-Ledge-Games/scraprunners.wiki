@@ -1,20 +1,24 @@
 {
   "main": {
-    "id": "58c0506ff9e66ef5",
+    "id": "5324373015726ba8",
     "type": "split",
     "children": [
       {
-        "id": "7b3caac50974641f",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "d3dce3fc375a442b",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Definitely not in the trash.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Definitely not in the trash"
             }
           }
         ]
@@ -172,8 +176,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d3dce3fc375a442b",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Definitely not in the trash.md",
     "Home.md",
     "2025-01-18.md",
     "Untitled.canvas"
