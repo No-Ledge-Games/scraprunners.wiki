@@ -1,5 +1,3 @@
-This is meant to be viewed in Obsidian.
-
 ## Setup
 This wiki is meant to be viewed in Obsidian. Follow these instructions for setup.
 
@@ -9,6 +7,6 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 3. Open Obsidian.
 4. Open the `Scraprunners-Wiki` folder as a new Vault.
 5. Press the gear icon in the bottom left.
-6. Add the Git and Version Control Diff plugins.
+6. Go to Community Plugins and enable the Git and Version Control Diff plugins.
 7. ???
 8. Profit!
