@@ -1,0 +1,1 @@
+these are the items that you transport between nodes to earn [[Scrap]].

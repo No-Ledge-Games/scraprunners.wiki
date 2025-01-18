@@ -1,0 +1,1 @@
+scrap is the new income of this wasted world.
