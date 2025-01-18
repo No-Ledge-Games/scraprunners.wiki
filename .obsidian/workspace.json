@@ -11,10 +11,14 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Home"
             }
           }
         ]
@@ -135,10 +139,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Scraprunners.md"
+                "file": "Home.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of Scraprunners"
+              "title": "Outline of Home"
             }
           },
           {
@@ -174,16 +178,18 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Home-page.md",
+    "Scraprunner.md",
+    "Monthly/Programming.md",
+    "Home.md",
     "Story/Game Flow.md",
     "Info/Factions/scientists.md",
-    "Scraprunner.md",
     "The Rizzler.md",
     "Info/Upgrades/engine.md",
     "Info/Mood boards/Player.canvas",
     "Info/Mood boards/Bandit.canvas",
     "Monthly/Music & Sounds.md",
     "Untitled Kanban.md",
-    "Monthly/Programming.md",
     "Monthly/Art.md",
     "Gameplay/Game Systems/Contracts.md",
     "Gameplay/Truck.md",
@@ -211,8 +217,6 @@
     "Boime Mood Boards",
     "Info/Mood boards/Savanna.canvas",
     "Info/Mood boards",
-    "Info/Biomes/Desert.md",
-    "Info/Upgrades/Tire.md",
     "Info/Factions",
     "Info/Biomes",
     "Info/Upgrades",
