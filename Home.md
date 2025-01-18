@@ -15,14 +15,14 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 		3. Version Control Diff
 		4. Paste Image Rename
 	- **Optional:**
-			1. Easy Typing
-			2. Full Calendar
-			3. Hider
-			4. Homepage
-			5. Natural Language Dates
-			6. Quick Switch++
-			7. Remember Cursor Position
-			8. Tag Wrangle
+		1.  Easy Typing
+		2. Full Calendar
+		3. Hider
+		4. Homepage
+		5. Natural Language Dates
+		6. Quick Switch++
+		7. Remember Cursor Position
+		8. Tag Wrangle
 
 	-  Make sure your plugins looks like this: 
 		- ![[_static/plugins.png]]
