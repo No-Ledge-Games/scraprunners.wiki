@@ -9,8 +9,21 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 2. Open the `Scraprunners-Wiki` folder as a new Vault.
 3. Press the gear icon in the bottom left.
 4. Go to Community Plugins and install/enable the following plugins:
-	1. Git
-	2. Version Control Diff
-	3. (You can install any others you'd like after this, but you need Git/VC Diff at a minimum to sync with this repo.)
-5. ???
-6. Profit!
+	- **Required:**
+		1. Git
+		2. Kanban
+		3. Version Control Diff
+		4. Paste Image Rename
+	- **Optional:**
+			1. Easy Typing
+			2. Full Calendar
+			3. Hider
+			4. Homepage
+			5. Natural Language Dates
+			6. Quick Switch++
+			7. Remember Cursor Position
+			8. Tag Wrangle
+
+	-  Make sure your plugins looks like this: ![[plugins.png]]
+1. ???
+2. Profit!
