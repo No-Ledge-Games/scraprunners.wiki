@@ -1,5 +1,0 @@
-You can spend [[Scrap]] at vendors to upgrade the 3 separate parts of your gameplay.
-
-- [[engine]]
-- [[weapons]]
-- [[Truck Bed]]

@@ -1,1 +1,0 @@
-a swamp with some oily patches throughout it.

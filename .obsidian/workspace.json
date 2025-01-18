@@ -11,14 +11,10 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "New tab"
             }
           }
         ]
@@ -138,11 +134,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Home.md"
-              },
+              "state": {},
               "icon": "lucide-list",
-              "title": "Outline of Home"
+              "title": "Outline"
             }
           },
           {
@@ -178,17 +172,17 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Home.md",
+    "The Rizzler.md",
+    "Info/Mood boards/Bandit.canvas",
+    "Monthly/Programming.md",
+    "Monthly/Music & Sounds.md",
     "Home-page.md",
     "Scraprunner.md",
-    "Monthly/Programming.md",
-    "Home.md",
     "Story/Game Flow.md",
     "Info/Factions/scientists.md",
-    "The Rizzler.md",
     "Info/Upgrades/engine.md",
     "Info/Mood boards/Player.canvas",
-    "Info/Mood boards/Bandit.canvas",
-    "Monthly/Music & Sounds.md",
     "Untitled Kanban.md",
     "Monthly/Art.md",
     "Gameplay/Game Systems/Contracts.md",
@@ -209,7 +203,6 @@
     "Gameplay/Player.md",
     "Gameplay/Music.md",
     "Info/Mood boards/Scientist.canvas",
-    "Info/General/Factions.md",
     "Info/Mood boards/Swamp.canvas",
     "Info/Mood boards/Desert.canvas",
     "Info/Mood boards/Forest.canvas",

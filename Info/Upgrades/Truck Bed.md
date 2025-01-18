@@ -1,1 +1,0 @@
-The truck bed can use [[upgrades]] to improve your yield and protect them on each contract.
