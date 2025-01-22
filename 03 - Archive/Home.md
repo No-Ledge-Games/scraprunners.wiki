@@ -20,6 +20,8 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 		8. Excalidraw
 		9. Dataview
 		10. Auto Card Link
+		11. File Color
+		12. Iconic
 	- **Optional:**
 		1. Easy Typing
 		2. Hider
