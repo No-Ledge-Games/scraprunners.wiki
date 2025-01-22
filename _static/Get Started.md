@@ -27,5 +27,5 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 		4. Quick Switch++
 		5. Remember Cursor Position
 
-5. Make sure you enable the Plugins and change any settings that you think you'll need for the Required plugins.
+5. Make sure you enable the Plugins and change any settings that you think you'll need for the Required plugins. The only thing you need to set if your homepage in the Homepage plugin.
 6. Welcome to the Vault!
