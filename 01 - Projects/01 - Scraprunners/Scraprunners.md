@@ -2,7 +2,7 @@ Welcome to the Scraprunners game Document. In here you'll find everything you'll
 
 Scraprunners is a game about taking your [[Truck]] across multiple [[Biomes]] and getting [[resources]] from one [[Node]] to another.
 
-## Monthly
+### Monthly
 
 [[Programming]]
 
