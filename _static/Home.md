@@ -14,17 +14,18 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 		2. Kanban
 		3. Version Control Diff
 		4. Paste Image Rename
+		5. Full Calendar
+		6. Homepage
+		7. Tag Wrangle
+		8. Excalidraw
+		9. Dataview
+		10. Auto Card Link
 	- **Optional:**
-		1.  Easy Typing
-		2. Full Calendar
-		3. Hider
-		4. Homepage
-		5. Natural Language Dates
-		6. Quick Switch++
-		7. Remember Cursor Position
-		8. Tag Wrangle
+		1. Easy Typing
+		2. Hider
+		3. Natural Language Dates
+		4. Quick Switch++
+		5. Remember Cursor Position
 
-	-  Make sure your plugins looks like this: 
-		- ![[_static/plugins.png]]
-1. ???
-2. Profit!
+5. Make sure you enable the Plugins and change any settings that you think you'll need for the Required plugins.
+6. Welcome to the Vault!

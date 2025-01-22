@@ -1,0 +1,1 @@
+Any old resources or notes we deem outdated or no longer needed. ALWAYS keep old shit somewhere, this is that somewhere.

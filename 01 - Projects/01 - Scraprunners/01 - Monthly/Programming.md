@@ -18,7 +18,7 @@ kanban-plugin: board
 ## Completed
 
 **Complete**
-- [x] [[Harpoon]]
+- [ ] [[Harpoon]]
 
 
 

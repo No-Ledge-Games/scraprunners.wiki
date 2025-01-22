@@ -1,12 +1,15 @@
 Welcome to the Scraprunners game Document. In here you'll find everything you'll need to know about the game.
 
-Scraprunners is a game about taking your [[Truck]] across multiple [[biomes]] and getting [[resources]] from one [[Node]] to another.
+Scraprunners is a game about taking your [[Truck]] across multiple [[Biomes]] and getting [[resources]] from one [[Node]] to another.
 
-### Monthly
+## Monthly
 
-##### [[Programming]]
-##### [[Art]]
-##### [[Music & Sounds]]
+[[Programming]]
+
+[[Art]]
+
+[[Music & Sounds]]
+
 ---
 ### Gameplay
 
@@ -22,11 +25,11 @@ Scraprunners is a game about taking your [[Truck]] across multiple [[biomes]] an
 
 ---
 ### Mood Boards
-##### [[biomes]]
+### [[Biomes]]
 ![[Desert.canvas]]
 ![[Forest.canvas]]
 ![[Lake Bed.canvas]]
 ![[Savanna.canvas]]
 ![[Swamp.canvas]]
-##### [[Factions]]
+### [[Factions]]
 ![[Player.canvas]]![[Scientist.canvas]]![[Bandit.canvas]]
