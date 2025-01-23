@@ -1,3 +1,15 @@
+---
+Game: Scraprunners
+tags:
+  - Player
+  - Gameplay
+  - Task
+  - Scraprunners
+Due Date: 2025-01-23
+Priority: "0"
+Status: Backlog
+---
+
 As [[Scraprunners]] do, you run scrap from one [[Node]] to another while protecting yourself from the pesky [[bandits]]. You accept [[Contracts]] from each [[Node]] and the value increases as the game goes on.
 
 

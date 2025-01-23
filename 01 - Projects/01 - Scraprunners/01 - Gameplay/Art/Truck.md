@@ -1,3 +1,17 @@
+---
+Game: Scraprunners
+tags:
+  - Gameplay
+  - Lore
+  - upgrade
+  - Player
+  - Programming
+  - Scraprunners
+Completed: false
+Priority: 0
+Due Date: 
+---
+
 The truck is main vestige for [[Scraprunners]]. You'll being using your truck to transport [[resources ]] between your factions [[Node]]. These nodes house some of the best [[Vendors]] for you to trade [[Scrap]]
 with to upgrade your truck.
 

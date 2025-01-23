@@ -1,7 +1,6 @@
 ---
-
 kanban-plugin: board
-
+Game: Scraprunners
 ---
 
 ## To-Do
@@ -10,6 +9,8 @@ kanban-plugin: board
 
 ## In-Progress
 
+- [ ] Get comfortable with Unreal
+- [ ] Integrate C-sharp plugin
 
 
 ## Completed

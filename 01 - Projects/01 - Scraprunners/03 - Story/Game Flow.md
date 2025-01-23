@@ -1,3 +1,10 @@
+---
+Game: Scraprunners
+tags:
+  - Scraprunners
+  - Gameplay
+---
+
 ##### The Beginning
 You spawn in with your new Robot hand and serial number and are met with a [[scientists]]. He tells you your truck is in front of you to connect to the [[Node]] at the [[Contracts]] station.
 

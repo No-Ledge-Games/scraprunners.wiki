@@ -1,14 +1,10 @@
 ---
-
 kanban-plugin: board
-
+Game: Scraprunners
 ---
 
 ## To-Do
 
-- [ ] [[Cannon]]
-- [ ] [[machine gun]]
-- [ ] [[upgrades]]
 
 
 ## In-Progress
@@ -18,7 +14,6 @@ kanban-plugin: board
 ## Completed
 
 **Complete**
-- [ ] [[Harpoon]]
 
 
 

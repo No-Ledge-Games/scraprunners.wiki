@@ -1,25 +1,20 @@
 ---
-
 kanban-plugin: board
-
+Game: Scraprunners
 ---
 
 ## To-Do
 
-- [ ] truck frame
-- [ ] truck suspension
-- [ ] truck [[engine]]
 
 
 ## In-Progress
 
-- [ ] tire base textures
 
 
 ## Completed
 
 **Complete**
-- [x] [[Tire]]
+- [x] Model 7 [[Tire]]
 
 
 
