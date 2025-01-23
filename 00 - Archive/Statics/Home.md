@@ -1,12 +1,13 @@
 ## Setup
-This wiki is meant to be viewed in Obsidian. Follow these instructions for setup.
 
-1. Download Obsidian.
+**This wiki is meant to be viewed in Obsidian. Follow these instructions for setup.**
+
+1. Download ***Obsidian***.
    
-2. Install Git (flesh this out)
+2. Install ***Git*** (flesh this out)
    
 3. Clone the repository:
-	1. Open your File Explorer
+	1. Open your ***File Explorer***
 	   
 	2. Go inside the folder you wise to host your Files
 	   
@@ -18,7 +19,7 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 	   
 	6. After cloning, disable autocrlf to avoid weird changes popping up in git staged changes: `git config core.autocrlf false` (flesh this out)
 	   
-5. Open Obsidian.
+5. Open ***Obsidian***.
    
 6. Open the `Scraprunners-Wiki` folder as a new Vault.
    

@@ -12,7 +12,7 @@ Priority: 0
 Due Date: 
 ---
 
-The truck is main vestige for [[Scraprunners]]. You'll being using your truck to transport [[resources ]] between your factions [[Node]]. These nodes house some of the best [[Vendors]] for you to trade [[Scrap]]
+The truck is main vestige for [[Scraprunners]]. You'll being using your truck to transport [[01 - Projects/01 - Scraprunners/02 - Info/General/resources]] between your factions [[Node]]. These nodes house some of the best [[Vendors]] for you to trade [[Scrap]]
 with to upgrade your truck.
 
 The truck is built with what is left around in the broken world. the [[engine]] needed to be able to handle the load so it was put in the passenger seat for power. 

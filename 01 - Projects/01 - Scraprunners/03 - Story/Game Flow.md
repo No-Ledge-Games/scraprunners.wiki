@@ -4,7 +4,6 @@ tags:
   - Scraprunners
   - Gameplay
 ---
-
 ##### The Beginning
 You spawn in with your new Robot hand and serial number and are met with a [[scientists]]. He tells you your truck is in front of you to connect to the [[Node]] at the [[Contracts]] station.
 
@@ -33,7 +32,7 @@ As you continue down your path of the [[Scraprunners]] before you. The map gets 
 ##### The Beginning of the End
 The [[Final Event]] happens when some time into the game and you unlock the [[Black Contract]]. One of the [[scientists]] explains to you what a [[Black Contract]] is and you can decide to take now or run a couple more other [[Contracts]]. But eventually the [[Black Contract]] will be the only one available.
 
-You are then put onto the last 2 contracts of the game which seem normal at first. But you load in prisoners of war instead of [[resources]].
+You are then put onto the last 2 contracts of the game which seem normal at first. But you load in prisoners of war instead of [[01 - Projects/01 - Scraprunners/02 - Info/General/resources]].
 
 The first mission introduce you to a new enemy [[The Rizzler]] that emps your truck so the [[bandits]] can attempt to rescue their people.
 
