@@ -9,4 +9,4 @@ tags:
   - Scraprunners
 ---
 
-[[Scraprunners]] music will be an immersive experience ranging from cyberpunk to wild west providing a unique setting.
+[[Scraprunners Homepage|Scraprunners]] music will be an immersive experience ranging from cyberpunk to wild west providing a unique setting.

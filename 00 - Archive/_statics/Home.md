@@ -54,11 +54,11 @@
 		5. Better word count
 		6. Multi Tag
 
-9. DO NOT CHANGE SETTINGS YET ON REQUIRED PLUGINS
-		1. This includes key binds
-   
+9. **DO NOT CHANGE SETTINGS YET ON PLUGINS**
+		*This includes key binds
+		   
 	1. The best way to get this working is for everyone to clone it once. After that, we’ll need to ignore the plugins folder to ensure you can customize your own settings without affecting others. Please wait until Ryan or Chris gives the go-ahead on Discord before making any changes to the settings. However, you’re free to add, remove, and edit notes without any issues, as long as the settings remain unchanged.
 	   
 	2. The required plugins have already been set up, so you shouldn’t need to make many changes. If, for any reason, we need to update a setting or add/remove a plugin, we’ll notify everyone in the Discord chat.
  
-9. Welcome to the Vault!
+9. Welcome to the Vault! You can head [[Homepage|Here]].

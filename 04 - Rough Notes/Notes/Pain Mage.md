@@ -1,0 +1,1 @@
+This is an enemy type, not sure what he does, but he's sick as.

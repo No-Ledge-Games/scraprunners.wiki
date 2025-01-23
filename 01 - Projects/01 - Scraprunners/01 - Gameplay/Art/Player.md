@@ -9,7 +9,7 @@ Priority: "0"
 Status: Backlog
 ---
 
-As [[Scraprunners]] do, you run scrap from one [[Node]] to another while protecting yourself from the pesky [[bandits]]. You accept [[Contracts]] from each [[Node]] and the value increases as the game goes on.
+As [[Scraprunner]] do, you run scrap from one [[Node]] to another while protecting yourself from the pesky [[bandits]]. You accept [[Contracts]] from each [[Node]] and the value increases as the game goes on.
 
 
 
