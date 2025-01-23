@@ -1,3 +1,7 @@
+---
+banner: "[[homepagethumbnail.png]]"
+---
+
 Listen, we’re just a bunch of friends making games and figuring things out as we go. We don't know what the fuck is going on. Right now though, we’re focusing on [[Scraprunners]] as we gear towards our first meeting.
 
 This space is where we keep it all—project ideas, useful resources, and monthly check-ins to help us stay on track (or at least try to). It’s all pretty casual, and the goal is to learn, create, and have a good time doing it.
@@ -34,12 +38,12 @@ When organizing folders or files, keep in mind that this works just like a Windo
 
 ## Here are some notable key binds
 
-| Link to another Notes                   | CTRL + L              |
-| --------------------------------------- | --------------------- |
-| Toggle to Reading Mode                  | CTRL + E              |
-| Toggle between live and source preview: | CTRL + Q              |
-| Add Header(s)                           | CTRL + 1 (or 2, 3, 4) |
-| Use template                            | CTRL + T              |
-| Open Command screen                     | CTRL + P              |
-| Search through File                     | CTRL + F              |
-| Search through all Files                | CTRL + SHIFT + F      |
+| ==Link to another Notes==              | ==CTRL + L==              |
+| -------------------------------------- | ------------------------- |
+| ==Add Header(s)==                      | ==CTRL + 1 (or 2, 3, 4)== |
+| Toggle between live and source preview | CTRL + Q                  |
+| Use template                           | CTRL + T                  |
+| ==Open Command screen==                | ==CTRL + P==              |
+| ==Open Projects==                      | ==CTRL + SHIFT + P==      |
+| Search through File                    | CTRL + F                  |
+| Search through all Files               | CTRL + SHIFT + F          |
