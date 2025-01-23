@@ -2,13 +2,14 @@
 This wiki is meant to be viewed in Obsidian. Follow these instructions for setup.
 
 1. Download Obsidian.
-2. Clone the repository:
+2. Install Git (flesh this out)
+3. Clone the repository:
 	1. `git clone https://github.com/killerHELIX/scraprunners.wiki.git Scraprunners-Wiki`
 	2. After cloning, disable autocrlf to avoid weird changes popping up in git staged changes: `git config core.autocrlf false`
-1. Open Obsidian.
-2. Open the `Scraprunners-Wiki` folder as a new Vault.
-3. Press the gear icon in the bottom left.
-4. Go to Community Plugins and install/enable the following plugins:
+4. Open Obsidian.
+5. Open the `Scraprunners-Wiki` folder as a new Vault.
+6. Press the gear icon in the bottom left.
+7. Go to Community Plugins and make sure the following plugins are enabled.:
 	- **Required:**
 		1. Git
 		2. Kanban
@@ -34,5 +35,7 @@ This wiki is meant to be viewed in Obsidian. Follow these instructions for setup
 		5. Better word count
 		6. Multi Tag
 
-5. Make sure you enable the Plugins and change any settings that you think you'll need for the Required plugins. The only thing you need to set if your homepage in the Homepage plugin and set the top three toggles.
-6. Welcome to the Vault!
+8. DO NOT CHANGE SETTINGS YET
+	1. The best way to get this working is for everyone to clone it once. After that, we’ll need to ignore the plugins folder to ensure you can customize your own settings without affecting others. Please wait until Ryan or Chris gives the go-ahead on Discord before making any changes to the settings. However, you’re free to add, remove, and edit notes without any issues—as long as the settings remain unchanged.
+	2. The required plugins have already been set up, so you shouldn’t need to make any changes. If, for any reason, we need to update a setting or add/remove a plugin, I’ll notify everyone in the Discord chat.
+10. Welcome to the Vault!

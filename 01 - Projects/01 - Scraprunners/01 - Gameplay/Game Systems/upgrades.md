@@ -14,11 +14,11 @@ Priority: "0"
 Status: Backlog
 ---
 
-Upgrades improve your [[Truck]] is various ways
+Upgrades are improvements that you can add to your [[Truck]]. The upgrades available are listed below.
 
 [[engine]]
 
-[[Tire]]
+[[Tires]]
 
 [[Truck Bed]]
 

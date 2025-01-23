@@ -16,7 +16,7 @@ Game: Scraprunners
 ## Completed
 
 **Complete**
-- [x] Model 7 [[Tire]]
+- [x] Model 7 [[Tires]]
 
 
 
