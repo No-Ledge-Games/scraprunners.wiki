@@ -2,13 +2,13 @@
 Game: Scraprunners
 tags:
   - Item
-  - Upgrade
+  - upgrade
   - Player
   - Sounds
   - Art
   - Gameplay
   - Lore
-  - Programming
+  - Code
   - Weapon
   - Task
   - Scraprunners

@@ -2,17 +2,17 @@
 Game: Scraprunners
 tags:
   - Item
-  - Upgrade
+  - upgrade
   - Player
   - Sounds
   - Art
   - Gameplay
   - Lore
-  - Programming
+  - Code
   - Weapon
   - Task
   - Scraprunners
+Status: Backlog
 Priority: "0"
-Status: Completed
 ---
 GUN

@@ -2,7 +2,7 @@
 tags:
   - Gameplay
   - Lore
-  - Programming
+  - Code
   - Art
   - Sounds
   - Friendly

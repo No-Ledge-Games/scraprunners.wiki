@@ -1,13 +1,13 @@
 ---
 tags:
   - Item
-  - Upgrade
+  - upgrade
   - Player
   - Sounds
   - Art
   - Gameplay
   - Lore
-  - Programming
+  - Code
   - Weapon
   - Bandits
   - Biome
@@ -30,11 +30,11 @@ Scraprunners is a game about taking your [[Truck]] across multiple [[biomes]] an
 
 ### Monthly
 
-[[Programming]]
+[[Jan-25_Code]]
 
-[[Art]]
+[[Jan-25_Art]]
 
-[[Music & Sounds]]
+[[Jan-25_Music & Sounds]]
 
 ---
 ### Gameplay
