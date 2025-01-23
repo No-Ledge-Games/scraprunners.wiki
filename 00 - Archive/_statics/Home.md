@@ -4,7 +4,9 @@
 
 1. Download ***Obsidian***.
    
-2. Install ***Git*** (flesh this out)
+2. Download and Install ***Git***
+   https://github.com/git-guides/install-git
+	   While Git it's installing, make an account on https://github.com/
    
 3. Clone the repository:
 	1. Open your ***File Explorer***
