@@ -30,7 +30,7 @@ Anyone can feel free to add to this below if you find a useful tool or trick.
 
 On the top right you can open up your side panel and click and drag the git tab to the bottom right so it stays out the way but always handy. (you can do this for any tab)
 
-
+When organizing folders or files, keep in mind that this works just like a Windows folder structure. The hierarchy you use here should mirror how you’d structure it on your computer. That’s why you’ll see descending numbers for items I want to keep fixed in the folder layout.
 
 ## Here are some notable key binds
 

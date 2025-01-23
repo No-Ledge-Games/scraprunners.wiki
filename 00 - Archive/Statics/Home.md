@@ -55,6 +55,7 @@
 		6. Multi Tag
 
 9. DO NOT CHANGE SETTINGS YET ON REQUIRED PLUGINS
+		1. This includes key binds
    
 	1. The best way to get this working is for everyone to clone it once. After that, we’ll need to ignore the plugins folder to ensure you can customize your own settings without affecting others. Please wait until Ryan or Chris gives the go-ahead on Discord before making any changes to the settings. However, you’re free to add, remove, and edit notes without any issues, as long as the settings remain unchanged.
 	   
