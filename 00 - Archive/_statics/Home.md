@@ -52,4 +52,4 @@
 		5. Better word count
 		6. Multi Tag
  
-8. Welcome to the Vault! You can head [[Homepage|Here]].
+8. Welcome to the Vault!
