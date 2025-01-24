@@ -12,21 +12,9 @@
 	   
    
 3. Clone the repository:
-<<<<<<< HEAD
 	1. Download the this obsidian vault from google
-	   [https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link](https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link "https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link")
-
-	2. Extract it where you want to store your files. 
-=======
-	1. Open your ***File Explorer***
-	   
-	2. Go inside the folder you wise to host your Files
-	   
-	3. Right-click and click "Open in Terminal"
-	4. Download `Scraprunners-Wiki` from [here](https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK). Extract wherever you want.
-	   
-	6. After cloning, disable autocrlf to avoid weird changes popping up in git staged changes: `git config core.autocrlf false` (flesh this out)
->>>>>>> origin/master
+	   [https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link](https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link "https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link" 
+	   And extract it where you want to store your files. 
 	   
 5. Open ***Obsidian***.
    
