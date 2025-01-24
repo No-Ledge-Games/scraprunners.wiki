@@ -11,18 +11,19 @@
 	2. Follow [these steps](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer) to set up your username/email in Git.
 	   
    
-3. Clone the repository:
+3. Download the Vault:
 	1. Download the this obsidian vault from google
-	   [https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link](https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link "https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link" 
+	   [https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link](https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link "https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link")
+	   
 	   And extract it where you want to store your files. 
 	   
-5. Open ***Obsidian***.
+4. Open ***Obsidian***.
    
-6. Open the `Scraprunners-Wiki` folder as a new Vault.
+5. Open the `Scraprunners-Wiki` folder as a new Vault.
    
-7. Press the gear icon in the bottom left.
+6. Press the gear icon in the bottom left.
    
-8. Go to Community Plugins and make sure the following required plugins are enabled.:
+7. Go to Community Plugins and make sure the following required plugins are enabled.:
 	- **Required:**
 		1. Git
 		2. Kanban
@@ -50,12 +51,5 @@
 		4. Quick Switch++
 		5. Better word count
 		6. Multi Tag
-
-9. **DO NOT CHANGE SETTINGS YET ON PLUGINS**
-		*This includes key binds
-		   
-	1. The best way to get this working is for everyone to clone it once. After that, we’ll need to ignore the plugins folder to ensure you can customize your own settings without affecting others. Please wait until Ryan or Chris gives the go-ahead on Discord before making any changes to the settings. However, you’re free to add, remove, and edit notes without any issues, as long as the settings remain unchanged.
-	   
-	2. The required plugins have already been set up, so you shouldn’t need to make many changes. If, for any reason, we need to update a setting or add/remove a plugin, we’ll notify everyone in the Discord chat.
  
-9. Welcome to the Vault! You can head [[Homepage|Here]].
+8. Welcome to the Vault! You can head [[Homepage|Here]].
