@@ -3,6 +3,7 @@
 **This wiki is meant to be viewed in Obsidian. Follow these instructions for setup.**
 
 1. Download ***Obsidian***.
+   https://obsidian.md/
    
 2. Download and Install ***Git***
    https://github.com/git-guides/install-git
