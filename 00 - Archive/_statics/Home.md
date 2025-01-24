@@ -3,16 +3,30 @@
 **This wiki is meant to be viewed in Obsidian. Follow these instructions for setup.**
 
 1. Download ***Obsidian***.
+   https://obsidian.md/
    
 2. Download and Install ***Git***
    https://github.com/git-guides/install-git
-	   While Git it's installing, make an account on https://github.com/
+	1. While Git is installing, make an account on https://github.com/
+	2. Follow [these steps](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer) to set up your username/email in Git.
+	   
    
 3. Clone the repository:
+<<<<<<< HEAD
 	1. Download the this obsidian vault from google
 	   [https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link](https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link "https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link")
 
 	2. Extract it where you want to store your files. 
+=======
+	1. Open your ***File Explorer***
+	   
+	2. Go inside the folder you wise to host your Files
+	   
+	3. Right-click and click "Open in Terminal"
+	4. Download `Scraprunners-Wiki` from [here](https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK). Extract wherever you want.
+	   
+	6. After cloning, disable autocrlf to avoid weird changes popping up in git staged changes: `git config core.autocrlf false` (flesh this out)
+>>>>>>> origin/master
 	   
 5. Open ***Obsidian***.
    
