@@ -1,15 +1,15 @@
 ---
 Game: Scraprunners
 tags:
-  - Enemy
-  - Gameplay
-  - Lore
-  - Code
-  - Art
-  - Sounds
-  - Bandits
-  - Task
-  - Scraprunners
+  - enemy
+  - gameplay
+  - lore
+  - code
+  - art
+  - sounds
+  - bandits
+  - task
+  - scraprunners
 Priority: "0"
 Status: Backlog
 ---

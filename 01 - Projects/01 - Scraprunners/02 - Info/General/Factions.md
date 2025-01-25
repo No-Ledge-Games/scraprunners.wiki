@@ -1,7 +1,7 @@
 ---
 Game: Scraprunners
 tags:
-  - Lore
-  - Faction
-  - Scraprunners
+  - lore
+  - faction
+  - scraprunners
 ---

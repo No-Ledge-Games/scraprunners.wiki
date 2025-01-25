@@ -1,11 +1,11 @@
 ---
 Game: Scraprunners
 tags:
-  - Lore
-  - Art
-  - Faction
-  - Scientists
-  - Scraprunners
+  - lore
+  - art
+  - faction
+  - scientists
+  - scraprunners
 ---
 [[friendly man]]
 Maybe church people

@@ -1,6 +1,6 @@
 ---
 banner: "[[codinghomepagethumbnail.jpg]]"
 tags:
-  - Resource
+  - resource
 ---
 code

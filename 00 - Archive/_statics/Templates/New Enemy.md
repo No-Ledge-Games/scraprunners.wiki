@@ -1,11 +1,11 @@
 ---
 tags:
-  - Enemy
-  - Gameplay
-  - Lore
-  - Code
-  - Art
-  - Sounds
-  - Bandits
+  - enemy
+  - gameplay
+  - lore
+  - code
+  - art
+  - sounds
+  - bandits
 Game: Scraprunners
 ---

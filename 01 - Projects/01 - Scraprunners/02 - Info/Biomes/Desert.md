@@ -1,13 +1,13 @@
 ---
 Game: Scraprunners
 tags:
-  - Biome
-  - Lore
-  - Gameplay
-  - Code
-  - Art
-  - Task
-  - Scraprunners
+  - biome
+  - lore
+  - gameplay
+  - code
+  - art
+  - task
+  - scraprunners
 Priority: "0"
 Status: Backlog
 ---

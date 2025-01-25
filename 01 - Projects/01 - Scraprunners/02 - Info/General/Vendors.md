@@ -1,18 +1,18 @@
 ---
 Game: Scraprunners
 tags:
-  - Friendly
-  - Gameplay
-  - Lore
-  - Code
-  - Art
-  - Sounds
-  - Scientists
-  - Scrap
-  - Task
-  - Scraprunners
-Priority: "0"
-Status: Backlog
+  - friendly
+  - gameplay
+  - lore
+  - code
+  - art
+  - sounds
+  - scientists
+  - scrap
+  - task
+  - scraprunners
+Status: Currently Working
+Priority: "4"
 ---
 You can spend [[Scrap]] at vendors to upgrade the 3 separate parts of your gameplay.
 

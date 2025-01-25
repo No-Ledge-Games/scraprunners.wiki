@@ -1,7 +1,6 @@
 ---
-tags: Lore
+tags: lore
 Game: Scraprunners
-
 ---
 In a world... Divided by Scrap... You must... Run!
 

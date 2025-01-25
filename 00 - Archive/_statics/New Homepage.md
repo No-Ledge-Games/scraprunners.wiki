@@ -10,11 +10,11 @@ cssclasses:
 
 # Monthly
 - ***🎨 Art***
-	- [[Jan-25_Art]]
+	- [[Feb-25_Art]]
 - ***👨‍💻 Code***
-	- [[Jan-25_Code]]
+	- [[Feb-25_Code]]
 - ***🎹 Music & Sound***
-	- [[Jan-25_Music & Sounds]]
+	- [[Feb-25_Music & Sounds]] 
 ## Scraprunners
 - **[[Scraprunners Homepage]]**
 	- [[Player]]
@@ -31,7 +31,7 @@ cssclasses:
 	- [[Black Contract]]
 	- [[Final Event]]
 - **Music** 
-	- [[Music]]
+	- [[Tag Page]]
 ## Resources
 - **[[Blender Homepage]]**
 	- Modeling

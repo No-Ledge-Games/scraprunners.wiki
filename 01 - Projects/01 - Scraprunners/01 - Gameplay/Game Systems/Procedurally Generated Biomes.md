@@ -1,10 +1,10 @@
 ---
 tags:
-  - Task
-  - Art
-  - Biome
-  - Code
-  - Gameplay
+  - task
+  - art
+  - biome
+  - code
+  - gameplay
 Priority: "5"
 Game: Scraprunners
 Due Date:

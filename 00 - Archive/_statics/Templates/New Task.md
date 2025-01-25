@@ -1,6 +1,6 @@
 ---
 tags:
-  - Task
+  - task
 Priority: []
 Game: Scraprunners
 Due Date: 

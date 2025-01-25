@@ -1,8 +1,7 @@
 ---
 banner: "[[blenderhomepagethumbnail.jpg]]"
 tags:
-  - Resource
-  - re
+  - resource
 ---
 
 fasd

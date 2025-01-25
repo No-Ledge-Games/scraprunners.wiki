@@ -1,10 +1,10 @@
 ---
 Game: Scraprunners
 tags:
-  - Lore
-  - Player
-  - Task
-  - Scraprunners
+  - lore
+  - player
+  - task
+  - scraprunners
 Priority: "0"
 Status: Backlog
 ---

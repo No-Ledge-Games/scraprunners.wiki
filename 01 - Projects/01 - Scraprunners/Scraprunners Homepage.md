@@ -1,25 +1,25 @@
 ---
 tags:
-  - Item
+  - item
   - upgrade
-  - Player
-  - Sounds
-  - Art
-  - Gameplay
-  - Lore
-  - Code
-  - Weapon
-  - Bandits
-  - Biome
-  - Contract
-  - Enemy
-  - Faction
-  - Friendly
-  - Music
-  - Scrap
-  - Scientists
+  - player
+  - sounds
+  - art
+  - gameplay
+  - lore
+  - code
+  - weapon
+  - bandits
+  - biome
+  - contract
+  - enemy
+  - faction
+  - friendly
+  - music
+  - scrap
+  - scientists
   - upgrade
-  - Scraprunners
+  - scraprunners
 Game: Scraprunners
 ---
 Welcome to the Scraprunners game Document. In here you'll find everything you'll need to know about the game.
@@ -45,7 +45,7 @@ Scraprunners is a game about taking your [[Truck]] across multiple [[Biomes]] an
 
 [[Player]]
 
-[[Music]]
+[[Tag Page]]
 
 [[Game Flow]]
 

@@ -1,9 +1,9 @@
 ---
 Game: Scraprunners
 tags:
-  - Lore
-  - Biome
-  - Scraprunners
+  - lore
+  - biome
+  - scraprunners
 ---
 
 biomes are the lands you cross the desert with your [[Truck]].

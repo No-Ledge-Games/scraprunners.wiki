@@ -1,9 +1,9 @@
 ---
 Game: Scraprunners
 tags:
-  - Enemy
-  - Lore
-  - Faction
-  - Bandits
-  - Scraprunners
+  - enemy
+  - lore
+  - faction
+  - bandits
+  - scraprunners
 ---

@@ -1,16 +1,16 @@
 ---
 Game: Scraprunners
 tags:
-  - Item
+  - item
   - upgrade
-  - Player
-  - Sounds
-  - Art
-  - Gameplay
-  - Lore
-  - Code
-  - Task
-  - Scraprunners
+  - player
+  - sounds
+  - art
+  - gameplay
+  - lore
+  - code
+  - task
+  - scraprunners
 Due Date: 2025-02-01
 Priority: "3"
 Status: Completed

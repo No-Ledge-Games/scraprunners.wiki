@@ -9,6 +9,7 @@ Game: Scraprunners
 
 - [ ] Integrate C-sharp plugin
 - [ ] Get comfortable with Unreal
+- [ ] [Vendors](01%20-%20Projects/01%20-%20Scraprunners/02%20-%20Info/General/Vendors.md)
 
 
 ## In-Progress

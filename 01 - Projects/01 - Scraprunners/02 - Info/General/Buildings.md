@@ -1,9 +1,9 @@
 ---
 tags:
-  - Art
+  - art
   - Procedural
-  - Code
-  - Biome
+  - code
+  - biome
 Completed: 
 Priority: 0
 Game: Scraprunners

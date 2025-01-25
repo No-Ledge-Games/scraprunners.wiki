@@ -1,11 +1,11 @@
 ---
 tags:
-  - Gameplay
-  - Lore
-  - Code
-  - Art
-  - Sounds
-  - Friendly
-  - Scientists
+  - gameplay
+  - lore
+  - code
+  - art
+  - sounds
+  - friendly
+  - scientists
 Game: Scraprunners
 ---

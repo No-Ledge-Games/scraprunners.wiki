@@ -1,12 +1,12 @@
 ---
 Game: Scraprunners
 tags:
-  - Gameplay
-  - Lore
-  - Player
-  - Code
-  - Music
-  - Scraprunners
+  - gameplay
+  - lore
+  - player
+  - code
+  - music
+  - scraprunners
 ---
 
 [[Scraprunners Homepage|Scraprunners]] music will be an immersive experience ranging from cyberpunk to wild west providing a unique setting.

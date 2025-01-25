@@ -1,12 +1,12 @@
 ---
 Game: Scraprunners
 tags:
-  - Gameplay
-  - Lore
+  - gameplay
+  - lore
   - upgrade
-  - Player
-  - Code
-  - Scraprunners
+  - player
+  - code
+  - scraprunners
 Completed: false
 Priority: 0
 Due Date: 
