@@ -13,7 +13,7 @@ tags:
   - scraprunners
 Due Date: 2025-02-01
 Priority: "3"
-Status: Completed
+Status: Currently Working
 ---
 
 Tires will be one of the [[upgrades]] for your [[Truck]]. There will be seven types of tires that will offer a range of buffs to the handling.
