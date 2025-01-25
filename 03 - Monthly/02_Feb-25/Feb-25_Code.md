@@ -8,8 +8,9 @@ Game: Scraprunners
 ## To-Do
 
 - [ ] Integrate C-sharp plugin
-- [ ] Get comfortable with Unreal
 - [ ] [Vendors](01%20-%20Projects/01%20-%20Scraprunners/02%20-%20Info/General/Vendors.md)
+- [ ] Get comfortable with Unreal
+- [ ] [Customization](01%20-%20Projects/01%20-%20Scraprunners/01%20-%20Gameplay/Game%20Systems/Customization.md)
 
 
 ## In-Progress
