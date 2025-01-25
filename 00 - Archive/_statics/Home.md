@@ -56,3 +56,5 @@
 9. Small change to be added add these two snippets to your .obsidian folder. if you dont see the folder, make sure you have "show hidden" enabled.
    ![[dashboard 2.css]]
    ![[dashboard-ReadLineLength 2.css]]
+   Add them here
+   ![[file structure.png]]
