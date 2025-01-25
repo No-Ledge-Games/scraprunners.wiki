@@ -53,4 +53,6 @@
 		6. Multi Tag
  
 8. Welcome to the Vault!
-9.  Small change to be added
+9. Small change to be added add these two snippets to your .obsidian folder. if you dont see the folder, make sure you have "show hidden" enabled.
+   ![[dashboard 2.css]]
+   ![[dashboard-ReadLineLength 2.css]]
