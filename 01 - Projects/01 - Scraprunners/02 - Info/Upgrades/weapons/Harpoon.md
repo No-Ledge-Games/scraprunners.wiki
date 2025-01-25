@@ -12,7 +12,7 @@ tags:
   - weapon
   - task
   - scraprunners
-Priority: "0"
+Priority: "3"
 Status: Backlog
 ---
 HARPOON

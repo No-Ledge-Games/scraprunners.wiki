@@ -8,7 +8,7 @@ tags:
   - art
   - task
   - scraprunners
-Priority: "0"
+Priority: "3"
 Status: Backlog
 ---
 

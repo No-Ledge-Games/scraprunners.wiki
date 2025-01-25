@@ -13,6 +13,6 @@ tags:
   - task
   - scraprunners
 Status: Backlog
-Priority: "0"
+Priority: "3"
 ---
 GUN

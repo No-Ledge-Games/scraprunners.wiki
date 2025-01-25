@@ -10,7 +10,7 @@ tags:
   - scrap
   - task
   - scraprunners
-Priority: "0"
+Priority: "5"
 Status: Backlog
 ---
 

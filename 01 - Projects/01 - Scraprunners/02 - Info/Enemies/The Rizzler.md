@@ -10,6 +10,6 @@ tags:
   - bandits
   - task
   - scraprunners
-Priority: "0"
 Status: Backlog
+Priority: "2"
 ---

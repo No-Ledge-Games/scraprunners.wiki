@@ -11,7 +11,7 @@ tags:
   - code
   - task
   - scraprunners
-Priority: "0"
 Status: Backlog
+Priority: "3"
 ---
 The truck bed can use [[upgrades]] to improve your yield and protect them on each contract.

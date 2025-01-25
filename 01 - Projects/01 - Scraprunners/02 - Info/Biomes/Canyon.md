@@ -8,7 +8,7 @@ tags:
   - art
   - task
   - scraprunners
-Priority: "0"
 Status: Backlog
+Priority: "3"
 ---
 Pod racer

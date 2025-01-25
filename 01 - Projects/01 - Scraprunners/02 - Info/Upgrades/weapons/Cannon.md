@@ -12,7 +12,7 @@ tags:
   - weapon
   - task
   - scraprunners
-Priority: "0"
+Priority: "5"
 Status: Backlog
 ---
 The cannon is the

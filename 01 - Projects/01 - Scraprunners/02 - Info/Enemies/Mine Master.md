@@ -8,8 +8,8 @@ tags:
   - art
   - sounds
   - bandits
-  - task
   - scraprunners
-Priority: "0"
+  - task
 Status: Backlog
+Priority: "1"
 ---
