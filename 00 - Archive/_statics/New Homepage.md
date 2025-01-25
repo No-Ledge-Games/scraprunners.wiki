@@ -18,7 +18,7 @@ cssclasses:
 ## Scraprunners
 - **[[Scraprunners Homepage]]**
 	- [[Player]]
-	- [[Enemies]]
+	- [[All Enemies]]
 -  **Gameplay**
 	- [[All Mood Boards|Mood Boards]]
 	- [[Game Flow]]
