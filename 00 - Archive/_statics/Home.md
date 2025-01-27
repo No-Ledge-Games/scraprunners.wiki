@@ -13,7 +13,7 @@
    
 3. Download the Vault:
 	1. Download the this obsidian vault from google
-	   [https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link](https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link "https://drive.google.com/drive/folders/1nwJ45saSoMGRyXwxrIwAbSIVvUdZ93nK?usp=drive_link")
+	   https://drive.google.com/drive/folders/1AUVxUndNSu_f3yW6OLnvBSBoL5xNUUkz?usp=drive_link
 	   
 	   And extract it where you want to store your files. 
 	   

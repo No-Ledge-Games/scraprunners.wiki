@@ -7,6 +7,7 @@ Game: Scraprunners
 
 ## To-Do
 
+- [ ] [[Texture all 7 tires]]
 
 
 ## In-Progress
