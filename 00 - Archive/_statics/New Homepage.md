@@ -17,13 +17,13 @@ cssclasses:
 	- [[Feb-25_Music & Sounds]] 
 ## Scraprunners
 - **[[Scraprunners Homepage]]**
-	- [[Player]]
+	- [[01 - Projects/01 - Scraprunners/01 - Gameplay/Art/Player]]
 	- [[All Enemies]]
 -  **Gameplay**
 	- [[All Mood Boards|Mood Boards]]
 	- [[Game Flow]]
 	- [[upgrades]]
-	- [[weapons]]
+	- [[01 - Projects/01 - Scraprunners/02 - Info/Upgrades/weapons/weapons]]
 - **Lore**
 	- [[World Setting]]
 	- [[Scraprunner]]

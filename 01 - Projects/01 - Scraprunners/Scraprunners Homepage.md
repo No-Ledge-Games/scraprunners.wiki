@@ -43,7 +43,7 @@ Scraprunners is a game about taking your [[Truck]] across multiple [[Biomes]] an
 
 [[Truck]]
 
-[[Player]]
+[[01 - Projects/01 - Scraprunners/01 - Gameplay/Art/Player]]
 
 [[Tag Page]]
 

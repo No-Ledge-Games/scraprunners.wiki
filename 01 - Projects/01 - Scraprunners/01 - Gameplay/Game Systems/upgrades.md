@@ -22,4 +22,4 @@ Upgrades are improvements that you can add to your [[Truck]]. The upgrades avail
 
 [[Truck Bed]]
 
-[[weapons]]
+[[01 - Projects/01 - Scraprunners/02 - Info/Upgrades/weapons/weapons]]
