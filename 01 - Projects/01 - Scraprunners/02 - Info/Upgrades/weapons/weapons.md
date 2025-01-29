@@ -16,6 +16,8 @@ Status: Backlog
 ---
 you can use [[upgrades]] for your weapon profiles or add new ones to your [[Truck]] rig.
 
+Ref 1 - https://fab.com/s/d50e1303bf09
+
 those weapons include
 
 - [[Cannon]]
