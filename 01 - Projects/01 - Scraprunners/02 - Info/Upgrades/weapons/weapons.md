@@ -18,6 +18,8 @@ you can use [[upgrades]] for your weapon profiles or add new ones to your [[Truc
 
 Ref 1 - https://fab.com/s/d50e1303bf09
 
+Ref 2 (wave machine) - https://fab.com/s/c90c46cb7fb9
+
 those weapons include
 
 - [[Cannon]]
