@@ -13,7 +13,15 @@ Game: Scraprunners
 - [ ] [Customization](01%20-%20Projects/01%20-%20Scraprunners/01%20-%20Gameplay/Game%20Systems/Customization.md)
 
 
-## In-Progress
+## Ryan
+
+
+
+## Jake
+
+
+
+## Alex
 
 
 
@@ -26,6 +34,6 @@ Game: Scraprunners
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false]}
 ```
 %%

@@ -1,13 +1,23 @@
 ---
+
 kanban-plugin: board
 Game: Scraprunners
+
 ---
 
 ## To-Do
 
 
 
-## In-Progress
+## John
+
+
+
+## Juliano
+
+
+
+## Travis
 
 
 
@@ -20,6 +30,6 @@ Game: Scraprunners
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false]}
 ```
 %%
