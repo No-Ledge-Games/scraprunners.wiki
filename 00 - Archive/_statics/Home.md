@@ -11,19 +11,23 @@
 	2. Follow [these steps](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer) to set up your username/email in Git.
 	   
    
-3. Download the Vault:
-	1. Download the this obsidian vault from google
-	   https://drive.google.com/drive/folders/1AUVxUndNSu_f3yW6OLnvBSBoL5xNUUkz?usp=drive_link
-	   
-	   And extract it where you want to store your files. 
-	   
-4. Open ***Obsidian***.
+3. Git Clone
+	1. Go to where you want to want install your Obsidian Vaults.
+	2. Right click and click open in terminal.
+	3. Paste this into the terminal and hit enter
+	   `git clone https://github.com/killerHELIX/scraprunners.wiki.git Scraprunners-Wiki`
+4. Download this .obsidian folder
+	1. https://drive.google.com/drive/folders/13xKIoJOzpC6-u5dT0I4TNIykzQHO7BFX?usp=drive_link
+	2. Extract that file
+	3. Copy and paste it in your scraprunners wiki vault. Should look like this ⬇️
+	   ![[1627cd7b4afc38c7c8c71ca737f58132.png]]
+5. Open ***Obsidian***.
    
-5. Open the `Scraprunners-Wiki` folder as a new Vault.
+6. Open the `Scraprunners-Wiki` folder as a new Vault.
    
-6. Press the gear icon in the bottom left.
+7. Press the gear icon in the bottom left.
    
-7. Go to Community Plugins and make sure the following required plugins are enabled.:
+8. Go to Community Plugins and make sure the following required plugins are enabled.:
 	- **Required:**
 		1. Git
 		2. Kanban
@@ -52,8 +56,8 @@
 		5. Better word count
 		6. Multi Tag
  
-8. Welcome to the Vault!
-9. Small change to be added add these two snippets to your .obsidian folder. if you dont see the folder, make sure you have "show hidden" enabled.
+9. Welcome to the Vault!
+10. Small change to be added add these two snippets to your .obsidian folder. if you dont see the folder, make sure you have "show hidden" enabled.
    ![[dashboard 2.css]]
    ![[dashboard-ReadLineLength 2.css]]
    Add them here
