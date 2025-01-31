@@ -17,5 +17,5 @@ Priority: "4"
 You can spend [[Scrap]] at vendors to upgrade the 3 separate parts of your gameplay.
 
 - [[engine]]
-- [[01 - Projects/01 - Scraprunners/02 - Info/Truck Info/weapons/weapons]]
+- [[01 - Projects/01 - Scraprunners/01 - Gameplay/Truck/weapons/weapons|weapons]]
 - [[Truck Bed]]
