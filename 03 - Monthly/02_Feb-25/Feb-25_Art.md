@@ -1,6 +1,6 @@
 ---
 
-kanban-plugin: board
+kanban-plugin: list
 Game: Scraprunners
 
 ---
@@ -31,6 +31,6 @@ Game: Scraprunners
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false]}
+{"kanban-plugin":"list","list-collapse":[false,false,false,false]}
 ```
 %%
