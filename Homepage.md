@@ -3,7 +3,7 @@ banner: "[[homepagethumbnail.png]]"
 cssclass: dash
 ---
 		Listen, none of us are trained game developers. We’re just a bunch of friends making games and figuring things out as we go. We don't know what the fuck is going on. So I can't stress this enough, don't take this too seriously and pretty much everything is subject to change. I also encourage everyone to take this on with stride, If you are not feeling it for a bit, then take a break.
-		This Page will change after the start of Febuary.
+		This Page will change in the middle of Febuary and then will be found in the Archive
 
 ## Welcome to the Team
 

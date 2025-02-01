@@ -7,7 +7,7 @@ tags:
 ##### The Beginning
 You spawn in with your new Robot hand and serial number and are met with a [[scientists]]. He tells you your truck is in front of you to connect to the [[Node]] at the [[Contracts]] station.
 
-You accept your first couple of contracts and while your crates are getting loaded up at the loading bay you are offered [[Customization]] for your truck. 
+You accept your first couple of contracts and while your crates are getting loaded up at the loading bay you are offered [[01 - Projects/01 - Scraprunners/01 - System Design/Game Systems/Customization]] for your truck. 
 
 Crates of the corresponding contracts are loaded up by hand using our [[Cargo System]].
 

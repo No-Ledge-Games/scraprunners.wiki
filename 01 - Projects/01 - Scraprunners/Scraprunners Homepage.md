@@ -34,7 +34,7 @@ I'm going to flesh this out for now here are some links that could be useful
 
 [[Truck]]
 
-[[01 - Projects/01 - Scraprunners/04 - Art/Art/Player]]
+[[Player Note]]
 
 [[Tag Page]]
 

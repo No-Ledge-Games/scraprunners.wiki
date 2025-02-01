@@ -10,7 +10,7 @@ Game: Scraprunners
 - [ ] Integrate C-sharp plugin
 - [ ] [Vendors](Vendors.md)
 - [ ] Get comfortable with Unreal
-- [ ] [Customization](Customization.md)
+- [ ] [Customization](01%20-%20Projects/01%20-%20Scraprunners/01%20-%20System%20Design/Game%20Systems/Customization.md)
 
 
 ## Ryan
