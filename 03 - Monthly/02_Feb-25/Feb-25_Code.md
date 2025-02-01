@@ -11,6 +11,7 @@ Game: Scraprunners
 - [ ] [Vendors](Vendors.md)
 - [ ] Get comfortable with Unreal
 - [ ] [Customization](01%20-%20Projects/01%20-%20Scraprunners/01%20-%20System%20Design/Game%20Systems/Customization.md)
+- [ ] [[Buildings]] generation
 
 
 ## Ryan
@@ -20,6 +21,7 @@ Game: Scraprunners
 ## Jake
 
 - [ ] [[01 - Projects/01 - Scraprunners/05 - Level Design/Desert|Desert]] generation
+- [ ] [[Landmarks]] generation
 
 
 ## Alex
