@@ -26,7 +26,7 @@ All our game projects live here. I’m a big believer in thinking ahead, so we�
 
 ### 02 - Resources
 
-We’re all pretty new to this, so this section is all about learning and growing together. This is where we’ll share anything useful that can help us improve our skills and make better games. Whether it’s videos, text tutorials, or little tricks we figure out along the way, this is the spot to drop them. We’ll be covering a range of topics, including [[Blender Homepage|Blender]] for 3D modeling and animation, [[Unreal Homepage|Unreal Engine]] for building and refining our games, and [[Coding Homepage|Coding]] tips to make everything work smoothly. Whether it’s a cool shortcut, a workflow improvement, or just something that made our lives easier, throw it in there
+We’re all pretty new to this, so this section is all about learning and growing together. This is where we’ll share anything useful that can help us improve our skills and make better games. Whether it’s videos, text tutorials, or little tricks we figure out along the way, this is the spot to drop them. We’ll be covering a range of topics, including [[Blender]] for 3D modeling and animation, [[Unreal]]] for building and refining our games, and [[Coding]] tips to make everything work smoothly. Whether it’s a cool shortcut, a workflow improvement, or just something that made our lives easier, throw it in there
 
 ### 03 - Monthly
 
