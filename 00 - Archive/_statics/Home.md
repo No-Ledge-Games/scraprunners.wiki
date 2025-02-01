@@ -20,7 +20,7 @@
 	1. https://drive.google.com/drive/folders/13xKIoJOzpC6-u5dT0I4TNIykzQHO7BFX?usp=drive_link
 	2. Extract that file
 	3. Copy and paste it in your scraprunners wiki vault. Should look like this ⬇️
-	   ![[1627cd7b4afc38c7c8c71ca737f58132.png]]
+	   ![[obsidian tutorial 1.png]]
 5. Open ***Obsidian***.
    
 6. Open the `Scraprunners-Wiki` folder as a new Vault.

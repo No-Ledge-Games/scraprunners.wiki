@@ -1,0 +1,3 @@
+This worm doesn't just appear in the [[01 - Projects/01 - Scraprunners/05 - Level Design/Desert|Desert]] like dune. It will most likely spawn there. But I think adding a [[01 - Projects/01 - Scraprunners/05 - Level Design/Swamp|Swamp]] worm or a [[Fissures]] work would be dope af. Like the the [[01 - Projects/01 - Scraprunners/05 - Level Design/Swamp|Swamp]] one would be green and and sharper head like an alligator. And the [[Fissures]] one could be rainbow colored like oil in water. [[fissures]]
+
+![[ebaedef84e1a0ea679e031b1231bddbc.png]]![[31a3349548734a3dd6974d64e095f4c9.png]]

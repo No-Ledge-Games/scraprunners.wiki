@@ -50,3 +50,4 @@ cssclasses:
 - **Recent Resource Updates**`$=dv.list(dv.pages('"02 - Resources"').sort(f=>f.file.mtime.ts,"desc").limit(5).file.link)`
 - **Stats**
 	- File Count - ***`$=dv.pages().length`***
+	- Weeks Worked On - ***`$=dv.pages('"03 - Monthly/00_Weekly Journal Entries"').length`***

@@ -1,6 +1,7 @@
 ---
 tags:
   - video-tutorial
+  - Art-tut
 ---
 
 ---
