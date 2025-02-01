@@ -47,4 +47,4 @@ I'm going to flesh this out for now here are some links that could be useful
 
 #### [[Factions]]
 
-#### [[01 - Projects/01 - Scraprunners/04 - Art/Art/Mood boards/Player|Player]]
+#### [[Player|Player]]
