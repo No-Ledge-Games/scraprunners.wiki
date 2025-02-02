@@ -12,7 +12,7 @@ Game: Scraprunners
 - [ ] Texture [[Tire 4]]
 - [ ] Texture [[Tire 5]]
 - [ ] Texture [[Tire 6]]
-- [ ] Texture [[Tires]]
+- [ ] Texture [[Tire 7]]
 - [ ] Texture suspension
 - [ ] Model door
 - [ ] Model cabin front
