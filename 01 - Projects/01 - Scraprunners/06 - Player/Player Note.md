@@ -11,7 +11,7 @@ Status: Backlog
 
 As [[Scraprunner]] do, you run scrap from one [[Node]] to another while protecting yourself from the pesky [[bandits]]. You accept [[Contracts]] from each [[Node]] and the value increases as the game goes on.
 
-The look -  [[Player]]
+The look -  [[Player Mood Board]]
 
 
 
