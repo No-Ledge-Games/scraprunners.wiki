@@ -13,7 +13,7 @@
 
 ---
 ## Scientist
-[[Mech Preist]]
+[[Mech Priest Mood Board]]
 
 ---
 ## Other

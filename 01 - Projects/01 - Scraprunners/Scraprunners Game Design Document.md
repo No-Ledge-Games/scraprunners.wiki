@@ -33,6 +33,17 @@ Defines the first spawn to the ending of the game.
 
 ---
 ## Systems
-Build mechanics that support the setting and story.
+Defines mechanics that support the setting and story.
+
+### Pillars
+These define the main elements of the gameplay
+#### Customization 
+
+#### Foot vs Vehicle combat?
+This is a possibility. I'm thinking the  [[Pain Mage]] can turn your truck off, until you fix it. So you can either get out and work on your truck through a little mini-game. Or pull out your gun and get to work. Also I'm reminded of the idea of picking up destroyed [[bandits]] parts and using them as a shield or attacking with them.
+
+#### Weapon Mechanics
+I want to have a basic cannon. I also want there to be an auto turret option, but it does less damage than if you shoot yourself.
+
 
 ---

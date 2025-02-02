@@ -23,7 +23,7 @@ cssclasses:
 	- [[All Mood Boards|Mood Boards]]
 	- [[Game Flow]]
 	- [[upgrades]]
-	- [[01 - Projects/01 - Scraprunners/01 - System Design/Truck/weapons/weapons]]
+	- [[weapons]]
 - **Lore**
 	- [[World Setting]]
 	- [[Scraprunner]]
