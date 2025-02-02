@@ -16,7 +16,7 @@ This Obsidian Vault is where we keep it all—project ideas, useful resources, a
 
 Take a look around, throw in your ideas, and let’s make something fucking awesome.
 
-## Tour
+## Tour Big balls
 ### 00 - Archive
 
 This is where we’ll stash anything old or no longer needed. Gotta keep the old stuff somewhere. Consider this the junk drawer of our project notes, resources, ideas we’ve moved on from. It’s also where we’ll store any static content for the page, like an overview of all notes and tasks or our templates.
