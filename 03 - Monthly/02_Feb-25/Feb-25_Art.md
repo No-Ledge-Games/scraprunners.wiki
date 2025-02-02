@@ -29,6 +29,7 @@ Game: Scraprunners
 - [ ] Model [[Truck frame]]
 - [ ] Model suspension
 - [ ] Figure extending truck frame
+- [ ] Dev log 1
 
 
 ## Tom
