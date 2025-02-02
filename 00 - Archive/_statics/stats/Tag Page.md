@@ -24,5 +24,10 @@ tags:
   - upgrade
   - video-tutorial
   - weapon
+  - Art-tut
+  - excalidraw
+  - Painting
+  - Resource
+  - weekly-journal-entry
 ---
 The tag haven.
