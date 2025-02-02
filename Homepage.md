@@ -60,3 +60,4 @@ Anyone can feel free to add to this below if you find a useful tool or trick.
 | ==Open Projects==                      | ==CTRL + SHIFT + P==            |
 | Search through File                    | CTRL + F                        |
 | Search through all Files               | CTRL + SHIFT + F                |
+| Use Template                           | CTRL + T                        |
