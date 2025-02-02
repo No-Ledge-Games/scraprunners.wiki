@@ -24,19 +24,15 @@ Game: Scraprunners
 ---
 I'm going to flesh this out during February. But expect any questions about the direction of the game to answered here.
 
-## Prologue
-
-
----
-## History
-
+## Setting
+Defines the space where the game takes place.
 
 ---
-## Game Overview
-
+## Story
+Defines the first spawn to the ending of the game.
 
 ---
-## Pillars
-
+## Systems
+Build mechanics that support the setting and story.
 
 ---
