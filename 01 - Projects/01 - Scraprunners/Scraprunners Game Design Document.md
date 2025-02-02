@@ -22,9 +22,7 @@ tags:
   - scraprunners
 Game: Scraprunners
 ---
-Welcome to the Scraprunners game Document. In here you'll find everything you'll need to know about the game.
-
-I'm going to flesh this out for now here are some links that could be useful
+I'm going to flesh this out during February. But expect any questions about the direction of the game to answered here.
 
 ## Prologue
 
