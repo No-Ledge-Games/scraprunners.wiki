@@ -1,19 +1,34 @@
 ---
 
-kanban-plugin: list
+kanban-plugin: board
 Game: Scraprunners
 
 ---
 
 ## To-Do
 
-- [ ] [[Texture all 7 tires]]
 - [ ] Texture [[Tire 2]]
+- [ ] Texture [[Tire 3]]
+- [ ] Texture [[Tire 4]]
+- [ ] Texture [[Tire 5]]
+- [ ] Texture [[Tire 6]]
+- [ ] Texture [[Tires]]
+- [ ] Texture suspension
+- [ ] Model door
+- [ ] Model cabin front
+- [ ] Model cabin/rollcage
+- [ ] Model undercabin
+- [ ] Model [[engine]]
+- [ ] Model engine piston holders
+- [ ] Figure out [[Truck Bed]]
 
 
 ## Chris
 
+- [ ] Create a game design document on [[Scraprunners Game Design Document]]
 - [ ] Model [[Truck frame]]
+- [ ] Model suspension
+- [ ] Figure extending truck frame
 
 
 ## Tom
@@ -31,6 +46,6 @@ Game: Scraprunners
 
 %% kanban:settings
 ```
-{"kanban-plugin":"list","list-collapse":[false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false]}
 ```
 %%

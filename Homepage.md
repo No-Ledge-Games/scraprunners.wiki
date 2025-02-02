@@ -8,7 +8,7 @@ cssclasses:
 
 ## Welcome to the Team
 
-Right now, we're focusing on [[Scraprunners Homepage|Scraprunners]] as our first official game. It all started when Chris, Jake, and Ryan worked on [[Scraprunners Homepage|Scraprunners]] for a Game Jam in S&box (Source 2). However, we quickly grew frustrated with Source 2 due to its lack of features and poor documentation. The experience was so frustrating that we decided to switch gears entirely and move to [[Unreal Homepage|Unreal Engine]] instead. And now, here we are, actually making a game!
+Right now, we're focusing on [[Scraprunners Game Design Document|Scraprunners]] as our first official game. It all started when Chris, Jake, and Ryan worked on [[Scraprunners Game Design Document|Scraprunners]] for a Game Jam in S&box (Source 2). However, we quickly grew frustrated with Source 2 due to its lack of features and poor documentation. The experience was so frustrating that we decided to switch gears entirely and move to [[Unreal Homepage|Unreal Engine]] instead. And now, here we are, actually making a game!
 
 ## Welcome to Obsidian
 
@@ -47,7 +47,7 @@ Anyone can feel free to add to this below if you find a useful tool or trick.
 3. When organizing folders or files, keep in mind that this works just like a Windows folder structure. The hierarchy you use here should mirror how you’d structure it on your computer. That’s why you’ll see descending numbers for items I want to keep fixed in the folder layout.
 
 4. If you want your link to look like something else that isn't the link itself. Reference this on how to do that:
-   [[Scraprunners Homepage|Scraprunners]]
+   [[Scraprunners Game Design Document|Scraprunners]]
 
 ## Here are some notable key binds
 

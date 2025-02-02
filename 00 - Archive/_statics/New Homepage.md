@@ -16,7 +16,7 @@ cssclasses:
 - ***🎹 Music & Sound***
 	- [[Feb-25_Music & Sounds]] 
 ## Scraprunners
-- **[[Scraprunners Homepage]]**
+- **[[Scraprunners Game Design Document]]**
 	- [[Player Note]]
 	- [[All Enemies]]
 -  **Gameplay**
