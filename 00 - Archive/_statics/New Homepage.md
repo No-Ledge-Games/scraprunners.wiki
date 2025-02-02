@@ -16,24 +16,16 @@ cssclasses:
 - ***🎹 Music & Sound***
 	- [[Feb-25_Music & Sounds]] 
 ## Scraprunners
-- **[[Scraprunners Game Design Document]]**
-	- [[Player Note]]
-	- [[All Enemies]]
+- **Story & Lore**`$=dv.list(dv.pages('"01 - Projects/01 - Scraprunners/03 - Story & Lore"').sort(f=>f.file.mtime.ts,"desc").limit(6).file.link)`
 -  **Gameplay**
 	- [[All Mood Boards|Mood Boards]]
 	- [[Game Flow]]
 	- [[upgrades]]
 	- [[weapons]]
-- **Lore**
-	- [[World Setting]]
-	- [[Scraprunner]]
-	- [[Factions]]
-	- [[Black Contract]]
-	- [[Final Event]]
 - **Music** 
-	- [[Tag Page]]
+	- 
 ## Resources
-- **Blender**`$=dv.list(dv.pages('"02 - Resources/Blender"').sort(f=>f.file.mtime.ts,"desc").limit(15).file.link)`
+- **Blender**`$=dv.list(dv.pages('"02 - Resources/Blender"').sort(f=>f.file.mtime.ts,"desc").limit(5).file.link)`
 - **[[Coding]]**
 	- Coding
 	- Coding 2
