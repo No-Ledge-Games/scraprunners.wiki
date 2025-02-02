@@ -8,7 +8,7 @@ cssclasses:
 
 ## Welcome to the Team
 
-Right now, we're focusing on [[Scraprunners Game Design Document|Scraprunners]] as our first official game. It all started when Chris, Jake, and Ryan worked on [[Scraprunners Game Design Document|Scraprunners]] for a Game Jam in S&box (Source 2). However, we quickly grew frustrated with Source 2 due to its lack of features and poor documentation. The experience was so frustrating that we decided to switch gears entirely and move to [[Unreal Homepage|Unreal Engine]] instead. And now, here we are, actually making a game!
+Right now, we're focusing on [[Scraprunners Game Design Document|Scraprunners]] as our first official game. It all started when Chris, Jake, and Ryan worked on [[Scraprunners Game Design Document|Scraprunners]] for a Game Jam in S&box (Source 2). However, we quickly grew frustrated with Source 2 due to its lack of features and poor documentation. The experience was so frustrating that we decided to switch gears entirely and move to [[Unreal|Unreal Engine]] instead. And now, here we are, actually making a game!
 
 ## Welcome to Obsidian
 

@@ -58,9 +58,7 @@
  
 9. Welcome to the Vault!
 10. Small change to be added add these two snippets to your .obsidian folder. if you dont see the folder, make sure you have "show hidden" enabled.
-11. Also changed kanban to cardboard
-12. Added Folder notes plugin
-13. Added tasks plugin
+11. Added Folder notes plugin
    ![[dashboard 2.css]]
    ![[dashboard-ReadLineLength 2.css]]
    Add them here

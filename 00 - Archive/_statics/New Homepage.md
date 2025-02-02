@@ -33,15 +33,12 @@ cssclasses:
 - **Music** 
 	- [[Tag Page]]
 ## Resources
-- **[[Blender Homepage]]**
-	- Modeling
-	- Rigging
-	- Animation
-- **[[Coding Homepage]]**
+- **Blender**`$=dv.list(dv.pages('"02 - Resources/Blender"').sort(f=>f.file.mtime.ts,"desc").limit(15).file.link)`
+- **[[Coding]]**
 	- Coding
 	- Coding 2
 	- Coding the Third
-- **[[Unreal Homepage]]**
+- **[[Unreal]]**
 	- Video Tutorials
 	- Text Tutorials 
 	- Internal Tutorials
