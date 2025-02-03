@@ -49,5 +49,8 @@ This will include all the truck systems and mechanics from customization
 ##### Weapon Mechanics
 I want to have a basic cannon. I also want there to be an auto turret option, but it does less damage than if you shoot yourself.
 
+#### Music
+Music will have instruments come in and out dependent on the situation around the player. Ex. Strings will build the environment and be met with drums once the [[bandits]] start a fight.
+
 
 ---
