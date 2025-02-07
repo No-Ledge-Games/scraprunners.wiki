@@ -6,8 +6,7 @@ cssclasses:
 		Listen, none of us are trained game developers. We’re just a bunch of friends making games and figuring things out as we go. We don't know what the fuck is going on. So I can't stress this enough, don't take this too seriously and pretty much everything is subject to change. I also encourage everyone to take this on with stride, If you are not feeling it for a bit, then take a break.
 		This Page will change in the middle of Febuary and then will be found in the Archive
 
-## Welcome to the Team bing bong
-
+## Welcome to the Team
 Right now, we're focusing on [[Scraprunners Game Design Document|Scraprunners]] as our first official game. It all started when Chris, Jake, and Ryan worked on [[Scraprunners Game Design Document|Scraprunners]] for a Game Jam in S&box (Source 2). However, we quickly grew frustrated with Source 2 due to its lack of features and poor documentation. The experience was so frustrating that we decided to switch gears entirely and move to [[Unreal|Unreal Engine]] instead. And now, here we are, actually making a game!
 
 ## Welcome to Obsidian
