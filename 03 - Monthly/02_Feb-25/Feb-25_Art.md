@@ -7,7 +7,6 @@ Game: Scraprunners
 
 ## To-Do
 
-- [ ] Texture [[Tire 3]]
 - [ ] Texture [[Tire 4]]
 - [ ] Texture [[Tire 5]]
 - [ ] Texture [[Tire 6]]
@@ -38,6 +37,7 @@ Game: Scraprunners
 
 ## Hans
 
+- [ ] Texture [[Tire 3]]
 
 
 ## Completed
